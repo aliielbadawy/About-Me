@@ -46,7 +46,7 @@ Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 - 🐚 **Unix Shell in Python**: tokenizing, parsing, and pipeline execution
 - 🧠 **Virtual Memory Simulator**: FIFO/LRU page replacement in a single-file web app
 - 🔍 **Browser Forensics Report**: Chrome/Firefox history, SQLite extraction, and malicious extension analysis
-
+- 🧑‍💻 **Autopwn-Ai**: Purple team pentesting powerd by AI
 ## Currently Learning
 
 - Deep Network Security
