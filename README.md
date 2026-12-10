@@ -18,6 +18,18 @@ Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 - **Media Manager, SUT Learning Hub** (Oct 2024 – Present)
 - **Content Editor, SUT Times Magazine** (Nov 2024 – Present)
 
+## Completed Courses (Cisco Networking Academy)
+
+- 🏅 **Getting Started with Cisco Packet Tracer** (May 2025, badge earned)
+- **Cyber Threat Management** (Nov 2025)
+- **Networking Basics** (Dec 2025)
+- **Introduction to Cybersecurity** (Mar 2026)
+- **Digital Safety and Security Awareness** (Mar 2026)
+- **Industrial Networking Essentials** (Mar 2026)
+- **Introduction to IoT and Digital Transformation** (Mar 2026)
+- **Introduction to Modern AI** (Mar 2026)
+- **Network Addressing and Basic Troubleshooting** (May 2026)
+
 ## What I'm Into
 
 - **Networking**: CCNA topics, routing (RIPv2/OSPF), VoIP, Cisco Packet Tracer labs, Routing and Switching
