@@ -18,18 +18,26 @@ Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 - **Media Manager, SUT Learning Hub** (Oct 2024 – Present)
 - **Content Editor, SUT Times Magazine** (Nov 2024 – Present)
 
-## Completed Courses (Cisco Networking Academy)
+## Completed Courses
+
+**Cisco Networking Academy**
 
 - 🏅 **Getting Started with Cisco Packet Tracer** (May 2025, badge earned)
 - 🏅 **Cyber Threat Management** (Nov 2025, badge earned)
-- 🏅**Networking Basics** (Dec 2025, badge earned)
-- 🏅**Introduction to Cybersecurity** (Mar 2026, badge earned)
-- 🏅**Digital Safety and Security Awareness** (Mar 2026, badge earned)
-- 🏅**Industrial Networking Essentials** (Mar 2026, badge earned)
-- 🏅**Introduction to IoT and Digital Transformation** (Mar 2026, badge earned)
-- 🏅**Introduction to Modern AI** (Mar 2026, badge earned)
-- 🏅**Network Addressing and Basic Troubleshooting** (May 2026, badge earned)
--   other completed courses will be added later
+- 🏅 **Networking Basics** (Dec 2025, badge earned)
+- 🏅 **Introduction to Cybersecurity** (Mar 2026, badge earned)
+- 🏅 **Digital Safety and Security Awareness** (Mar 2026, badge earned)
+- 🏅 **Industrial Networking Essentials** (Mar 2026, badge earned)
+- 🏅 **Introduction to IoT and Digital Transformation** (Mar 2026, badge earned)
+- 🏅 **Introduction to Modern AI** (Mar 2026, badge earned)
+- 🏅 **Network Addressing and Basic Troubleshooting** (May 2026, badge earned)
+
+**Huawei ICT Academy**
+
+- 🏅 **5G Basics: What it's all about** (May 2026, certificate earned)
+
+_Other completed courses will be added later._
+
 ## What I'm Into
 
 - **Networking**: CCNA topics, routing (RIPv2/OSPF), VoIP, Cisco Packet Tracer labs, Routing and Switching
