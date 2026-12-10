@@ -1,14 +1,14 @@
 # Hi, I'm Ali M. Elbadawy
 
-Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, and securing things that actually run. I also lead media and design for my university's student community.
+Network and cybersecurity student from Egypt , into building, breaking, and securing things that actually run. I also lead media and design for my university's student community.
 
 ## About Me
 
-- 🎓 BTech in **Cyber Security and Network** at **ElSewedy University of Technology (SUTech)**, Sep 2024 – Jun 2028
-- 📍 6th of October, Giza, Egypt
-- 🌐 Languages: Arabic (native) and English
-- 🎨 Head of Media and Design, Engineering and Computer Science committee (SUTech Student Union)
-- 🌱 Media Manager at SUT Learning Hub, and Content Editor at SUT Times Magazine
+-  BTech in **Cyber Security and Network** at **ElSewedy University of Technology (SUTech)**, Sep 2024 – Jun 2028
+-  6th of October, Giza, Egypt
+-  Languages: Arabic (native) and English
+-  Head of Media and Design, Engineering and Computer Science committee (SUTech Student Union)
+- Media Manager at SUT Learning Hub, and Content Editor at SUT Times Magazine
 
 ## Experience
 
@@ -63,11 +63,11 @@ _Other completed courses will be added later._
 
 ## Projects
 
-- 📌 [**SUTECH Notice Board**](https://github.com/aliielbadawy/SUTECH-Notice-board): a course notice board built as a team project
-- 🐚 **Unix Shell in Python**: tokenizing, parsing, and pipeline execution
-- 🧠 **Virtual Memory Simulator**: FIFO/LRU page replacement in a single-file web app
-- 🔍 **Browser Forensics Report**: Chrome/Firefox history, SQLite extraction, and malicious extension analysis
-- 🧑‍💻 [**Autopwn-Ai**](https://github.com/aliielbadawy/autopwn-ai): Purple team pen-testing powered by AI
+- [**SUTECH Notice Board**](https://github.com/aliielbadawy/SUTECH-Notice-board): a course notice board built as a team project
+-  **Unix Shell in Python**: tokenizing, parsing, and pipeline execution
+-  **Virtual Memory Simulator**: FIFO/LRU page replacement in a single-file web app
+-  **Browser Forensics Report**: Chrome/Firefox history, SQLite extraction, and malicious extension analysis
+-  [**Autopwn-Ai**](https://github.com/aliielbadawy/autopwn-ai): Purple team pen-testing powered by AI
 
 ## Currently Learning
 
@@ -78,8 +78,8 @@ _Other completed courses will be added later._
 
 ## Get in Touch
 
-- 💼 LinkedIn: [aliielbadawy](https://www.linkedin.com/in/aliielbadawy)
-- 🐙 GitHub: [@aliielbadawy](https://github.com/aliielbadawy)
-- 📍 Egypt
+- LinkedIn: [aliielbadawy](https://www.linkedin.com/in/aliielbadawy)
+-  GitHub: [@aliielbadawy](https://github.com/aliielbadawy)
+- Egypt
 
 ---
