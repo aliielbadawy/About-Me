@@ -20,8 +20,8 @@ Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 
 ## What I'm Into
 
-- **Networking**: CCNA topics, routing (RIPv2/OSPF), VoIP, Cisco Packet Tracer labs
-- **Cybersecurity and Digital Forensics**: web security, browser forensics, Wireshark analysis
+- **Networking**: CCNA topics, routing (RIPv2/OSPF), VoIP, Cisco Packet Tracer labs, Routing and Switching
+- **Cybersecurity and Digital Forensics**: web security, browser forensics, Wireshark analysis, blue team projects
 - **Linux**: command line, shell scripting, and system administration
 - **Systems**: Active Directory lab setups, Hackintosh experiments, OS internals
 - **Python**: scripting, sockets, and small tools (a Unix shell, a virtual memory simulator)
@@ -49,7 +49,8 @@ Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 
 ## Currently Learning
 
-- Deeper networking and Active Directory administration
+- Deep network security
+- Active Directory administration
 - Web security and digital forensics
 - Getting more hands-on with real-world IT and network projects
 
