@@ -23,7 +23,7 @@ Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 - **Networking**: CCNA topics, routing (RIPv2/OSPF), VoIP, Cisco Packet Tracer labs, Routing and Switching
 - **Cybersecurity and Digital Forensics**: web security, browser forensics, Wireshark analysis, blue team projects
 - **Linux**: command line, shell scripting, and system administration
-- **Systems**: Active Directory lab setups, Hackintosh experiments, OS internals
+- **Systems**: Active Directory, OS internals (Windows / macOS)
 - **Python**: scripting, sockets, and small tools (a Unix shell, a virtual memory simulator)
 - **JavaScript**: building web apps and interfaces (SUTECH Notice Board, virtual memory simulator)
 - **Media and Design**: Photoshop, video editing, content creation
