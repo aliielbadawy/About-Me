@@ -1,7 +1,6 @@
-# About-Me
-# Hi, I'm Ali Elbadawy
+# Hi, I'm Ali 👋
 
-Network and Cybersecurity student from Egypt 🇪🇬, into building, breaking, and securing things that actually run. I also lead media and design for my university's student community.
+Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, and securing things that actually run. I also lead media and design for my university's student community.
 
 ## About Me
 
@@ -21,8 +20,8 @@ Network and Cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 
 ## What I'm Into
 
-- **Networking**: CCNA topics, routing (RIPv2/OSPF), VoIP, Cisco Packet Tracer labs, Routing and Switching
-- **Cybersecurity and Digital Forensics**: web security, browser forensics, Wireshark analysis , blue team Projects
+- **Networking**: CCNA topics, routing (RIPv2/OSPF), VoIP, Cisco Packet Tracer labs
+- **Cybersecurity and Digital Forensics**: web security, browser forensics, Wireshark analysis
 - **Linux**: command line, shell scripting, and system administration
 - **Systems**: Active Directory lab setups, Hackintosh experiments, OS internals
 - **Python**: scripting, sockets, and small tools (a Unix shell, a virtual memory simulator)
@@ -46,11 +45,11 @@ Network and Cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 - 🐚 **Unix Shell in Python**: tokenizing, parsing, and pipeline execution
 - 🧠 **Virtual Memory Simulator**: FIFO/LRU page replacement in a single-file web app
 - 🔍 **Browser Forensics Report**: Chrome/Firefox history, SQLite extraction, and malicious extension analysis
-- 🧑‍💻 [**Autopwn-Ai**:] (https://github.com/aliielbadawy/autopwn-ai): Purple team pen-testing powered by AI
+- 🧑‍💻 [**Autopwn-Ai**](https://github.com/aliielbadawy/autopwn-ai): Purple team pen-testing powered by AI
+
 ## Currently Learning
 
-- Deep Network Security
-- Active Directory administration
+- Deeper networking and Active Directory administration
 - Web security and digital forensics
 - Getting more hands-on with real-world IT and network projects
 
@@ -58,3 +57,8 @@ Network and Cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 
 - 💼 LinkedIn: [aliielbadawy](https://www.linkedin.com/in/aliielbadawy)
 - 🐙 GitHub: [@aliielbadawy](https://github.com/aliielbadawy)
+- 📍 Egypt
+
+---
+
+⭐ Thanks for stopping by!
