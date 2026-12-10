@@ -1,4 +1,4 @@
-# Hi, I'm Ali 👋
+# Hi, I'm Ali M. Elbadawy
 
 Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, and securing things that actually run. I also lead media and design for my university's student community.
 
@@ -61,5 +61,3 @@ Network and cybersecurity student from Egypt 🇪🇬, into building, breaking, 
 - 📍 Egypt
 
 ---
-
-⭐ Thanks for stopping by!
